@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shahzaib — Web Designer &amp; UI/UX Designer</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed-variant": "#673d00",
+            "on-surface": "#e1e2ed",
+            "primary-fixed-dim": "#d0bcff",
+            "on-background": "#e1e2ed",
+            "error": "#ffb4ab",
+            "surface-container-highest": "#32343d",
+            "secondary": "#adc6ff",
+            "primary": "#d0bcff",
+            "surface-variant": "#32343d",
+            "primary-container": "#a078ff",
+            "on-primary": "#3c0091",
+            "on-secondary": "#002e6a",
+            "surface-container-high": "#272a32",
+            "on-error": "#690005",
+            "primary-fixed": "#e9ddff",
+            "tertiary-fixed-dim": "#ffb869",
+            "surface-container-lowest": "#0b0e16",
+            "tertiary-fixed": "#ffdcbb",
+            "tertiary-container": "#ca801e",
+            "on-primary-fixed-variant": "#5516be",
+            "surface": "#11131b",
+            "error-container": "#93000a",
+            "on-tertiary-fixed": "#2c1700",
+            "outline": "#958ea0",
+            "surface-tint": "#d0bcff",
+            "on-tertiary": "#482900",
+            "on-primary-fixed": "#23005c",
+            "on-surface-variant": "#cbc3d7",
+            "surface-container": "#1d1f27",
+            "secondary-fixed-dim": "#adc6ff",
+            "surface-dim": "#11131b",
+            "on-tertiary-container": "#3f2300",
+            "surface-bright": "#373942",
+            "background": "#11131b",
+            "secondary-container": "#0566d9",
+            "outline-variant": "#494454",
+            "inverse-primary": "#6d3bd7",
+            "tertiary": "#ffb869",
+            "inverse-on-surface": "#2e3039",
+            "on-error-container": "#ffdad6",
+            "on-secondary-container": "#e6ecff",
+            "on-primary-container": "#340080",
+            "on-secondary-fixed-variant": "#004395",
+            "inverse-surface": "#e1e2ed",
+            "surface-container-low": "#191b23",
+            "on-secondary-fixed": "#001a42",
+            "secondary-fixed": "#d8e2ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xl": "3.5rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "2rem",
+            "space-sm": "0.5rem",
+            "space-lg": "2rem"
+          },
+          "fontFamily": {
+            "body-md": ["Inter"],
+            "label-lg": ["Inter"],
+            "label-sm": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-sm": ["Inter"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "label-md": ["Inter"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "title-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "title-lg": ["Inter"]
+          },
+          "fontSize": {
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    @keyframes floatSlow {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+    .animate-fade-in-up {
+      animation: fadeInUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .animate-float-slow {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+    .glass-card {
+      background: rgba(29, 31, 39, 0.55);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+    .glass-card-hover {
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .glass-card-hover:hover {
+      transform: translateY(-3px);
+      border-color: rgba(160, 120, 255, 0.45);
+      box-shadow: 0 12px 32px -8px rgba(160, 120, 255, 0.18);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-primary-container/30 selection:text-primary overflow-x-hidden">
+<div class="fixed inset-0 pointer-events-none -z-10 overflow-hidden">
+<div class="absolute -top-40 -left-40 w-[520px] h-[520px] rounded-full bg-primary-container/15 blur-[140px]"></div>
+<div class="absolute top-1/3 -right-40 w-[480px] h-[480px] rounded-full bg-secondary-container/15 blur-[140px]"></div>
+<div class="absolute -bottom-40 left-1/3 w-[440px] h-[440px] rounded-full bg-primary-container/10 blur-[140px]"></div>
+</div>
+<div class="px-4 md:px-8 pt-4 sticky top-4 z-50">
+<header class="bg-surface-container/70 dark:bg-surface-container/70 backdrop-blur-md rounded-full border border-outline-variant/30 dark:border-outline-variant/30 shadow-lg flex justify-between items-center w-full max-w-7xl mx-auto px-6 py-3 z-50">
+<a class="text-headline-sm font-headline-sm text-on-surface dark:text-on-surface tracking-tight flex items-center gap-2" href="#home">
+<span class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-primary-container to-secondary-container"></span>
+<span>Shahzaib</span>
+</a>
+<nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7">
+<a class="nav-link text-primary dark:text-primary font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#home">Home</a>
+<a class="nav-link text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#about">About</a>
+<a class="nav-link text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#skills">Skills</a>
+<a class="nav-link text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#services">Services</a>
+<a class="nav-link text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#projects">Projects</a>
+<a class="nav-link text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gradient-to-r from-primary-container to-secondary-container text-on-secondary-container font-label-lg text-label-lg shadow-md hover:shadow-primary-container/30 active:scale-95 transition-all duration-150" href="#contact">
+<span>Contact</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_outward">arrow_outward</span>
+</a>
+<button aria-label="Toggle Menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high/80 border border-outline-variant/30 text-on-surface" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</header>
+<div class="hidden md:hidden mt-2 max-w-7xl mx-auto rounded-xl bg-surface-container/90 backdrop-blur-xl border border-outline-variant/30 p-4 shadow-xl" id="mobile-menu">
+<nav class="flex flex-col gap-3">
+<a class="mobile-nav-link px-3 py-2 rounded-lg text-primary font-label-lg text-label-lg bg-primary-container/10" href="#home">Home</a>
+<a class="mobile-nav-link px-3 py-2 rounded-lg text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface hover:bg-surface-container-high/50" href="#about">About</a>
+<a class="mobile-nav-link px-3 py-2 rounded-lg text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface hover:bg-surface-container-high/50" href="#skills">Skills</a>
+<a class="mobile-nav-link px-3 py-2 rounded-lg text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface hover:bg-surface-container-high/50" href="#services">Services</a>
+<a class="mobile-nav-link px-3 py-2 rounded-lg text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface hover:bg-surface-container-high/50" href="#projects">Projects</a>
+<a class="mobile-nav-link px-3 py-2 rounded-lg text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface hover:bg-surface-container-high/50" href="#contact">Contact</a>
+</nav>
+</div>
+</div>
+<main class="max-w-7xl mx-auto px-4 md:px-8">
+<section class="pt-16 pb-20 md:pt-24 md:pb-28 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center" id="home">
+<div class="lg:col-span-7 space-y-6 animate-fade-in-up">
+<div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-primary-container/15 border border-primary-container/30 text-primary font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span>Available for Freelance &amp; Full-Time</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+          Hi, I'm <span class="bg-gradient-to-r from-primary via-primary-container to-secondary bg-clip-text text-transparent">Shahzaib</span>
+</h1>
+<p class="font-headline-sm text-headline-sm text-secondary">
+          Professional Web Designer &amp; UI/UX Designer
+        </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+          I craft modern, user-centric digital experiences that merge minimalist aesthetics with futuristic precision—turning complex product ideas into intuitive, high-converting interfaces.
+        </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-lg bg-gradient-to-r from-primary-container to-secondary-container text-on-secondary-container font-label-lg text-label-lg shadow-lg shadow-primary-container/25 hover:shadow-primary-container/40 hover:-translate-y-0.5 active:scale-95 transition-all duration-200" href="#projects">
+<span>View My Work</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-lg glass-card border border-outline-variant/40 text-on-surface font-label-lg text-label-lg hover:border-primary/50 hover:-translate-y-0.5 active:scale-95 transition-all duration-200" href="#contact">
+<span>Get in Touch</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="mail">mail</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-5 relative flex justify-center lg:justify-end">
+<div class="relative w-full max-w-md">
+<div class="absolute -inset-4 rounded-2xl bg-gradient-to-tr from-primary-container/30 via-transparent to-secondary-container/30 blur-2xl opacity-70"></div>
+<div class="relative glass-card rounded-2xl p-3 border border-outline-variant/30 shadow-2xl">
+<img alt="Shahzaib - Professional Web Designer and UI/UX Designer" class="w-full aspect-square object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_8aVtHVcYw-XIcHPxaO30ncM7YM7_OJ8WaSe8ZbRXHl4nMRqQes213ILR8Kf9Pp8E9VUxAQXDHzwywcNvbi18B2DfQ1DQP9vrqZr34mhcS3xNpzWI6jEEySHfKWW7AvBscr6HCq1pVfCSRUEnRVs_7nRlqoIAJxVlu55JIEB3YBSEORKlv_73Q62-DHkhHQbCs41MI0f93BH_k1nwqCRmDO-t4FKvlTq2b5srcm4"/>
+</div>
+<div class="animate-float-slow absolute -left-4 md:-left-8 top-8 glass-card rounded-xl px-4 py-3 border border-outline-variant/40 shadow-xl flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-container/20 border border-primary-container/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]" data-icon="workspace_premium">workspace_premium</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">5+ Years</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Experience</p>
+</div>
+</div>
+<div class="animate-float-slow absolute -right-4 md:-right-6 bottom-8 glass-card rounded-xl px-4 py-3 border border-outline-variant/40 shadow-xl flex items-center gap-3" style="animation-delay: 1.5s;">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/20 border border-secondary-container/30 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]" data-icon="verified">verified</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">50+ Projects</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Delivered</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 border-t border-outline-variant/15" id="about">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<div class="lg:col-span-5 space-y-4">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">About Me</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Designing with clarity, purpose, and craft.
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            I'm Shahzaib, a passionate web designer and UI/UX specialist dedicated to creating modern, user-friendly, and visually stunning websites. I bridge the gap between human-centered research and pixel-perfect front-end execution.
+          </p>
+</div>
+<div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-3 gap-5">
+<div class="glass-card glass-card-hover rounded-xl p-6 border border-outline-variant/25 space-y-3">
+<div class="w-11 h-11 rounded-lg bg-primary-container/15 border border-primary-container/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="lightbulb">lightbulb</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Design Philosophy</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Every interface should feel effortless. I strip away visual noise so users can focus on what matters most.
+            </p>
+</div>
+<div class="glass-card glass-card-hover rounded-xl p-6 border border-outline-variant/25 space-y-3">
+<div class="w-11 h-11 rounded-lg bg-secondary-container/15 border border-secondary-container/30 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface">User-First Approach</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Grounded in empathy, usability testing, and clear information architecture to maximize engagement.
+            </p>
+</div>
+<div class="glass-card glass-card-hover rounded-xl p-6 border border-outline-variant/25 space-y-3">
+<div class="w-11 h-11 rounded-lg bg-primary-container/15 border border-primary-container/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="tune">tune</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Pixel-Perfect Execution</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              From Figma prototypes to responsive production code, every spacing token and micro-interaction is intentional.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 border-t border-outline-variant/15" id="skills">
+<div class="max-w-2xl space-y-3 mb-12">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">My Skills</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          Tools &amp; Technologies
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          A refined stack for designing and building responsive, accessible, and high-performing digital products.
+        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+<div class="glass-card glass-card-hover rounded-xl p-5 border border-outline-variant/25 space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="code">code</span>
+<span class="font-title-md text-title-md text-on-surface">HTML5</span>
+</div>
+<span class="font-label-md text-label-md text-primary">95%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full w-[95%] rounded-full bg-gradient-to-r from-primary-container to-secondary-container"></div>
+</div>
+</div>
+<div class="glass-card glass-card-hover rounded-xl p-5 border border-outline-variant/25 space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="palette">palette</span>
+<span class="font-title-md text-title-md text-on-surface">CSS3</span>
+</div>
+<span class="font-label-md text-label-md text-secondary">95%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full w-[95%] rounded-full bg-gradient-to-r from-primary-container to-secondary-container"></div>
+</div>
+</div>
+<div class="glass-card glass-card-hover rounded-xl p-5 border border-outline-variant/25 space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="javascript">javascript</span>
+<span class="font-title-md text-title-md text-on-surface">JavaScript</span>
+</div>
+<span class="font-label-md text-label-md text-primary">88%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full w-[88%] rounded-full bg-gradient-to-r from-primary-container to-secondary-container"></div>
+</div>
+</div>
+<div class="glass-card glass-card-hover rounded-xl p-5 border border-outline-variant/25 space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="grid_view">grid_view</span>
+<span class="font-title-md text-title-md text-on-surface">Bootstrap</span>
+</div>
+<span class="font-label-md text-label-md text-secondary">90%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full w-[90%] rounded-full bg-gradient-to-r from-primary-container to-secondary-container"></div>
+</div>
+</div>
+<div class="glass-card glass-card-hover rounded-xl p-5 border border-outline-variant/25 space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="devices">devices</span>
+<span class="font-title-md text-title-md text-on-surface">Responsive Web Design</span>
+</div>
+<span class="font-label-md text-label-md text-primary">96%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full w-[96%] rounded-full bg-gradient-to-r from-primary-container to-secondary-container"></div>
+</div>
+</div>
+<div class="glass-card glass-card-hover rounded-xl p-5 border border-outline-variant/25 space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="layers">layers</span>
+<span class="font-title-md text-title-md text-on-surface">UI/UX Design</span>
+</div>
+<span class="font-label-md text-label-md text-secondary">94%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full w-[94%] rounded-full bg-gradient-to-r from-primary-container to-secondary-container"></div>
+</div>
+</div>
+<div class="glass-card glass-card-hover rounded-xl p-5 border border-outline-variant/25 space-y-3 sm:col-span-2 lg:col-span-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="design_services">design_services</span>
+<span class="font-title-md text-title-md text-on-surface">Figma</span>
+</div>
+<span class="font-label-md text-label-md text-primary">96%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full w-[96%] rounded-full bg-gradient-to-r from-primary-container to-secondary-container"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 border-t border-outline-variant/15" id="services">
+<div class="max-w-2xl space-y-3 mb-12">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">My Services</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+          What I Can Do For You
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          End-to-end design and front-end solutions tailored for startups, SaaS products, and ambitious brands.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="glass-card glass-card-hover rounded-xl p-7 border border-outline-variant/25 space-y-4">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary-container/30 to-secondary-container/30 border border-primary-container/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]" data-icon="web">web</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Website Design</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Bespoke, modern websites engineered to elevate your brand identity and captivate visitors from the first scroll.
+          </p>
+</div>
+<div class="glass-card glass-card-hover rounded-xl p-7 border border-outline-variant/25 space-y-4">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary-container/30 to-secondary-container/30 border border-primary-container/30 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[26px]" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Landing Page Design</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            High-converting product and campaign landing pages with clear visual hierarchy and persuasive storytelling.
+          </p>
+</div>
+<div class="glass-card glass-card-hover rounded-xl p-7 border border-outline-variant/25 space-y-4">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary-container/30 to-secondary-container/30 border border-primary-container/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]" data-icon="dashboard_customize">dashboard_customize</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">UI/UX Design</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Intuitive web and mobile app interfaces backed by user flows, wireframes, and scalable Figma design systems.
+          </p>
+</div>
+<div class="glass-card glass-card-hover rounded-xl p-7 border border-outline-variant/25 space-y-4">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary-container/30 to-secondary-container/30 border border-primary-container/30 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[26px]" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Portfolio Design</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Editorial, gallery-grade personal portfolios that showcase your work with authority and memorable polish.
+          </p>
+</div>
+<div class="glass-card glass-card-hover rounded-xl p-7 border border-outline-variant/25 space-y-4 md:col-span-2 lg:col-span-2">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary-container/30 to-secondary-container/30 border border-primary-container/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]" data-icon="responsive_layout">responsive_layout</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Responsive Website Development</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xl">
+            Clean, semantic HTML5, CSS3, JavaScript, and Bootstrap implementation that adapts seamlessly across desktop, tablet, and mobile viewports.
+          </p>
+</div>
+</div>
+</section>
+<section class="py-20 border-t border-outline-variant/15" id="projects">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+<div class="max-w-2xl space-y-3">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">My Projects</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Selected Case Studies
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            A curated collection of digital products, SaaS dashboards, and web experiences crafted with precision.
+          </p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<article class="glass-card glass-card-hover rounded-xl overflow-hidden border border-outline-variant/25 flex flex-col">
+<div class="aspect-[16/10] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A sleek dark-mode SaaS analytics dashboard UI mockup displayed on a floating glassmorphic screen, featuring deep obsidian and navy surfaces, glowing purple-to-blue gradient charts, clean minimalist typography, and subtle ambient rim lighting in a futuristic studio setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAELhOSbkrSdJlj77j2RP5vRspFTAVYJbmW1g0ksZztPcEHHFeI_dsD-3FvxK_H87-JqbxT1vFrfHYjTSYYQWn79j3RNhxD_esClEM6wQbzs8xP_HQ0HoywReqBrKmOAJbqrUB0YoYzZtqHjV5DwVWK7Q62agTHzi8ApOGBQQ2DpDvzdMqyWkDSe6ISGwXUTtRNU8inq3MQ57Uw3FJGV1Y1wczPHo8tUwc7x41Cn9g"/>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+<div class="space-y-2.5">
+<span class="inline-block px-3 py-1 rounded-full bg-primary-container/15 border border-primary-container/30 text-primary font-label-md text-label-md">UI/UX Design</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">NovaPulse Analytics</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Real-time SaaS telemetry dashboard with modular bento widgets and dark-first data visualization.
+              </p>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-gradient-to-r from-primary-container to-secondary-container text-on-secondary-container font-label-md text-label-md hover:opacity-95 transition-opacity" href="#contact">
+<span>Live Preview</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-outline-variant/40 text-on-surface font-label-md text-label-md hover:border-primary/50 transition-colors" href="#contact">
+<span>Case Study</span>
+</a>
+</div>
+</div>
+</article>
+<article class="glass-card glass-card-hover rounded-xl overflow-hidden border border-outline-variant/25 flex flex-col">
+<div class="aspect-[16/10] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A futuristic fintech mobile banking app interface presented on two sleek dark smartphones floating over a deep navy background, showcasing translucent glassmorphic cards, electric blue and purple gradient accents, and crisp minimalist typography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTi1RoyXPvO9crGLKKBY2Bhx7h8r8R0Eptoo-4a8w8_vH4xwIptXDtMf-k53PaqvZZxvSWTQNehXUodGYqkikXsJQa6hUUKxi2k6ej4fYcFX0Ill5uy6AKGoBLienyjbi6deXC23gLMIEjaAB9lohBqLQBMEx61ewsNsn1awy-yBCaoRq0KQR2f-Qx1je_2Y-xvoqVLC8N_6KWyIGgmlIBzz500NXARNp_kbMLF0c"/>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+<div class="space-y-2.5">
+<span class="inline-block px-3 py-1 rounded-full bg-secondary-container/15 border border-secondary-container/30 text-secondary font-label-md text-label-md">Mobile App UI</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">AetherPay Wallet</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Next-gen crypto and multi-currency wallet designed for frictionless peer-to-peer transfers.
+              </p>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-gradient-to-r from-primary-container to-secondary-container text-on-secondary-container font-label-md text-label-md hover:opacity-95 transition-opacity" href="#contact">
+<span>Live Preview</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-outline-variant/40 text-on-surface font-label-md text-label-md hover:border-primary/50 transition-colors" href="#contact">
+<span>Case Study</span>
+</a>
+</div>
+</div>
+</article>
+<article class="glass-card glass-card-hover rounded-xl overflow-hidden border border-outline-variant/25 flex flex-col">
+<div class="aspect-[16/10] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A minimalist luxury e-commerce web design showcase on a wide desktop monitor, dark obsidian theme with subtle purple radial glow, high-contrast editorial product photography, glassmorphic navigation bar, and clean modern typography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC11MkgOZqLzbB3adI-4Z7Rr8waZBzlsQse8g66R_cTFQlfhawX--P223SdcwC94uA6SJJO6sMWZtkWmxftohW1jCcptydv7bWyO-xVsY0c2a54SOp2bnYH4gGzPJPrIUFA7Ig62JcCQdBK7Ag-5KjnclZf4XrOYqgpWUO1eBTckUWQylkwZoRGuVWU8NSXW-oLpy1NmgUd478e-ZeRPWS_yE4wM1Qhe4Q4ckLykDY"/>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+<div class="space-y-2.5">
+<span class="inline-block px-3 py-1 rounded-full bg-primary-container/15 border border-primary-container/30 text-primary font-label-md text-label-md">Web Design</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Kairo Studio Store</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Editorial e-commerce experience for a minimalist tech accessories brand with fluid micro-interactions.
+              </p>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-gradient-to-r from-primary-container to-secondary-container text-on-secondary-container font-label-md text-label-md hover:opacity-95 transition-opacity" href="#contact">
+<span>Live Preview</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-outline-variant/40 text-on-surface font-label-md text-label-md hover:border-primary/50 transition-colors" href="#contact">
+<span>Case Study</span>
+</a>
+</div>
+</div>
+</article>
+<article class="glass-card glass-card-hover rounded-xl overflow-hidden border border-outline-variant/25 flex flex-col">
+<div class="aspect-[16/10] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="An AI creative writing assistant landing page concept in dark mode, featuring glowing purple and blue neural network abstract visuals, frosted glassmorphic feature cards, and sharp modern sans-serif typography on a deep navy canvas." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuNV3qytLRneOfsotKjJZoQwB08AWhs0Aw8CjQQgLbB2RtTo8stjfIvBeHCzoUcdYGHkwuGzHE7t3OfuW1pfbg1aHyMdWq0zOWgoubwvL4pO7X1b5VFW1Dt1wUNJa81_Z-OeXHpJKdgJkq0zZwFePBzoZPwdYeAkqdZIn6r3bPV64R3pY1-RA5V8GRN9X3Jka7PRkwgAzxO1pk477AVs8y7gz_evxhw3YTYcwGJ2A"/>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+<div class="space-y-2.5">
+<span class="inline-block px-3 py-1 rounded-full bg-secondary-container/15 border border-secondary-container/30 text-secondary font-label-md text-label-md">Landing Page</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">SynthFlow AI</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                High-converting SaaS launch page with interactive prompt previews and atmospheric glassmorphism.
+              </p>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-gradient-to-r from-primary-container to-secondary-container text-on-secondary-container font-label-md text-label-md hover:opacity-95 transition-opacity" href="#contact">
+<span>Live Preview</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-outline-variant/40 text-on-surface font-label-md text-label-md hover:border-primary/50 transition-colors" href="#contact">
+<span>Case Study</span>
+</a>
+</div>
+</div>
+</article>
+<article class="glass-card glass-card-hover rounded-xl overflow-hidden border border-outline-variant/25 flex flex-col">
+<div class="aspect-[16/10] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A modern architecture and interior design portfolio website displayed on a sleek laptop, dark-first aesthetic with deep charcoal surfaces, subtle electric blue accents, and balanced asymmetric grid layout." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFjeqOW2hqb993T3qqta-K1iUIv-e1WeO3AB14C1eYKV2XsDwQQeLlD_hMupp9MMuaC_MsW8pffKzeFgLzRfKzhqKzBnY7_MEeLuXraCxxuI9Ec_zUJgAN_7HKWp43WIt-1XqMYEKMEahnGlAJwSowIeWkULbXYtdQCAJgACu2J4WLsJI2D7iCaqVjbYI1zolcwAip4qOuV-V5PGnvNiq8-zYgpu-MinAeUva1bjw"/>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+<div class="space-y-2.5">
+<span class="inline-block px-3 py-1 rounded-full bg-primary-container/15 border border-primary-container/30 text-primary font-label-md text-label-md">Portfolio Design</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Vespera Architects</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Gallery-style architectural showcase emphasizing generous whitespace and immersive full-bleed imagery.
+              </p>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-gradient-to-r from-primary-container to-secondary-container text-on-secondary-container font-label-md text-label-md hover:opacity-95 transition-opacity" href="#contact">
+<span>Live Preview</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-outline-variant/40 text-on-surface font-label-md text-label-md hover:border-primary/50 transition-colors" href="#contact">
+<span>Case Study</span>
+</a>
+</div>
+</div>
+</article>
+<article class="glass-card glass-card-hover rounded-xl overflow-hidden border border-outline-variant/25 flex flex-col">
+<div class="aspect-[16/10] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A responsive cloud developer platform documentation and workspace UI shown across desktop and tablet screens, dark navy background, glowing purple syntax highlights, and crisp glassmorphic sidebar navigation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJeBTBA_id3l3R5izsFwcfHivjVM1Zz-moz8FdGP4S5W1dmZAp_voqgUL3j64oDlKldgBtTb8do59F9M3OP3loRXQMN16UVQDjbOvCeCQNCRZiwf32vJKmG_m26Wsj8sRlDwLmhBKWsMQGoIy_IDhtY0s4EG842yvAILP6anb5KXDWLhUzMjkoejICRYVSmeEM2XEavkc2M-vK_l8T3K5SVq2bEv-aoGnwM_0SulM"/>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+<div class="space-y-2.5">
+<span class="inline-block px-3 py-1 rounded-full bg-secondary-container/15 border border-secondary-container/30 text-secondary font-label-md text-label-md">Responsive Web</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">OrbitCloud Docs</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Developer-focused portal and responsive web app built with semantic HTML5, CSS3, and modular UI tokens.
+              </p>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-gradient-to-r from-primary-container to-secondary-container text-on-secondary-container font-label-md text-label-md hover:opacity-95 transition-opacity" href="#contact">
+<span>Live Preview</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-outline-variant/40 text-on-surface font-label-md text-label-md hover:border-primary/50 transition-colors" href="#contact">
+<span>Case Study</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="py-20 border-t border-outline-variant/15" id="contact">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<div class="lg:col-span-5 space-y-8">
+<div class="space-y-3">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Get in Touch</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+              Let's build something extraordinary.
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Have a project in mind or looking for a dedicated UI/UX &amp; Web Designer? Reach out directly or send a message.
+            </p>
+</div>
+<div class="space-y-4">
+<div class="glass-card rounded-xl p-4 border border-outline-variant/25 flex items-center gap-4">
+<div class="w-11 h-11 rounded-lg bg-primary-container/15 border border-primary-container/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Direct Email</p>
+<a class="font-title-md text-title-md text-on-surface hover:text-primary transition-colors" href="mailto:hello@shahzaib.design">hello@shahzaib.design</a>
+</div>
+</div>
+<div class="glass-card rounded-xl p-4 border border-outline-variant/25 flex items-center gap-4">
+<div class="w-11 h-11 rounded-lg bg-secondary-container/15 border border-secondary-container/30 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Location &amp; Availability</p>
+<p class="font-title-md text-title-md text-on-surface">Remote Worldwide • Available Now</p>
+</div>
+</div>
+</div>
+<div class="space-y-3">
+<p class="font-label-md text-label-md text-on-surface-variant">Connect on Social</p>
+<div class="flex flex-wrap items-center gap-3">
+<a aria-label="Dribbble" class="w-11 h-11 rounded-xl glass-card border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-primary hover:border-primary/50 transition-all" href="https://dribbble.com" rel="noopener noreferrer" target="_blank">
+<span class="font-label-md text-label-md">Dr</span>
+</a>
+<a aria-label="Behance" class="w-11 h-11 rounded-xl glass-card border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-secondary hover:border-secondary/50 transition-all" href="https://behance.net" rel="noopener noreferrer" target="_blank">
+<span class="font-label-md text-label-md">Be</span>
+</a>
+<a aria-label="LinkedIn" class="w-11 h-11 rounded-xl glass-card border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-primary hover:border-primary/50 transition-all" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">
+<span class="font-label-md text-label-md">In</span>
+</a>
+<a aria-label="GitHub" class="w-11 h-11 rounded-xl glass-card border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-secondary hover:border-secondary/50 transition-all" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="font-label-md text-label-md">Gh</span>
+</a>
+<a aria-label="X / Twitter" class="w-11 h-11 rounded-xl glass-card border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-primary hover:border-primary/50 transition-all" href="https://x.com" rel="noopener noreferrer" target="_blank">
+<span class="font-label-md text-label-md">X</span>
+</a>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7">
+<form class="glass-card rounded-2xl p-6 md:p-8 border border-outline-variant/30 space-y-5" id="contact-form">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="name">Name</label>
+<input class="w-full rounded-lg bg-surface-container-lowest border border-outline-variant/40 px-4 py-3 text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-container/25 transition-all" id="name" name="name" placeholder="John Doe" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="email">Email</label>
+<input class="w-full rounded-lg bg-surface-container-lowest border border-outline-variant/40 px-4 py-3 text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-container/25 transition-all" id="email" name="email" placeholder="john@company.com" required="" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="subject">Subject</label>
+<input class="w-full rounded-lg bg-surface-container-lowest border border-outline-variant/40 px-4 py-3 text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-container/25 transition-all" id="subject" name="subject" placeholder="Website Redesign / UI/UX Project" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="message">Message</label>
+<textarea class="w-full rounded-lg bg-surface-container-lowest border border-outline-variant/40 px-4 py-3 text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-container/25 transition-all resize-none" id="message" name="message" placeholder="Tell me about your project, timeline, and goals..." required="" rows="5"></textarea>
+</div>
+<div class="flex items-center justify-between gap-4 pt-2">
+<p class="font-body-sm text-body-sm text-primary hidden" id="form-status">Thanks! Your message has been sent.</p>
+<button class="ml-auto inline-flex items-center gap-2.5 px-7 py-3.5 rounded-lg bg-gradient-to-r from-primary-container to-secondary-container text-on-secondary-container font-label-lg text-label-lg shadow-lg shadow-primary-container/25 hover:shadow-primary-container/40 active:scale-95 transition-all duration-200" type="submit">
+<span>Send Message</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="send">send</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-surface-container-low dark:bg-surface-container-low border-t border-outline-variant/20 dark:border-outline-variant/20 w-full mt-12">
+<div class="w-full max-w-7xl mx-auto px-8 py-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="flex items-center gap-4">
+<span class="text-title-lg font-title-lg text-on-surface dark:text-on-surface">Shahzaib</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant dark:text-on-surface-variant">© 2025 Shahzaib. All rights reserved.</span>
+</div>
+<nav aria-label="Footer Navigation" class="flex flex-wrap items-center justify-center gap-6">
+<a class="text-primary dark:text-primary font-label-md text-label-md hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#home">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-md text-label-md hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#about">About</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-md text-label-md hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#skills">Skills</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-md text-label-md hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#services">Services</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-md text-label-md hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#projects">Projects</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-md text-label-md hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+</div>
+</footer>
+<script>
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+    }
+
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+    if (contactForm && formStatus) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        formStatus.classList.remove('hidden');
+        contactForm.reset();
+        setTimeout(() => {
+          formStatus.classList.add('hidden');
+        }, 4000);
+      });
+    }
+  </script>
+</body></html>
